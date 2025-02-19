@@ -1,7 +1,7 @@
 # Suggested chapters
 
 ## Learn how to layout components
-A GUI is a place where several interactive and non interactive components are layout together. Designing a new GUI starts by thinking how to pack together its components. This chapter explain how layout work on Cuis.
+A GUI is a place where several interactive and non interactive components are layout together. Designing a new GUI starts by thinking how to pack together its components. This chapter explain how layout works in Cuis.
 
 ## A first use case
 A starter chapter to design from scratch a first interactive GUI.
