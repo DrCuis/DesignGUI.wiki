@@ -67,6 +67,9 @@ view
 	openInWorld
 ```
 
+![Greeter morph](cuis-morphic-greeter.png)
+
+
 Let's change the simple "Hello World" app we've built so it can be
 inside a window that is opened from the World menu. In the previous
 code, edit the end of the script to insert our view in a SystemWindow:
