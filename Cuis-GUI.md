@@ -49,8 +49,8 @@ input := TextModelMorph withText: '' ::
 greetingLabel := LabelMorph contents: '' ::
 	color: Color red;
 	font: FontFamily defaultFamilyAndPointSize bold.
-"Create a button that when clicked sends
-  the message #greet to the current object."
+"Create a button that when clicked execute 
+ the associated block of code"
 button := PluggableButtonMorph 
 	model: [greetingLabel contents: 'Hello, ', input text, '!']
 	action: #value.
