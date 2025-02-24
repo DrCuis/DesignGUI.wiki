@@ -31,7 +31,7 @@ The key to hold down depends on your platform.
 It is the command key in macOS and the control key in other platforms.
 Click the red button in the upper-left of the halo to remove the morph.
 
-## Learn how to layout components
+### Learn how to layout components
 
 A GUI is a place where several interactive and non-interactive components
 are laid out together.
@@ -123,7 +123,7 @@ to implement a simple application.
 
 1. Enter a name in the text input and click the "Greet" button.
 
-## Creating a Window
+### Creating a Window
 
 Let's change the simple "Hello World" app we've built
 so it can be inside a window that is opened from the World menu.
