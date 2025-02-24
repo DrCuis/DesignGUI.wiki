@@ -16,7 +16,7 @@ Instances of `LayoutMorph` can be nested to achieve pretty much any layout.
 
 ## Quick Start
 
-Open a Workspace and evaluate the following expressions.
+Open a Workspace and execute the following expressions.
 
 ```smalltalk
 box := ColoredBoxMorph new.
@@ -31,104 +31,65 @@ The key to hold down depends on your platform.
 It is the command key in macOS and the control key in other platforms.
 Click the red button in the upper-left of the halo to remove the morph.
 
-### Learn how to layout components
+Rendering a single morph isn't particularly interesting.  Let's render
+some label, a text input, and a button to implement a simple
+application. In a new Workspace execute the following application
+code:
 
-A GUI is a place where several interactive and non-interactive components
-are laid out together.
-Designing a new GUI starts by thinking how to pack together its components.
-This chapter explain how layout works in Cuis.
+```smalltalk
+| view input greetingLabel button row |
+view := LayoutMorph newColumn.
+"Create a single-line text input.
+  Using zero for the height causes it to calculate
+  the minimum required height for a single line."
+input := TextModelMorph withText: '' ::
+	hideScrollBarsIndefinitely;
+	morphExtent: 200 @ 0;
+	wrapFlag: false.
+greetingLabel := LabelMorph contents: '' ::
+	color: Color red;
+	font: FontFamily defaultFamilyAndPointSize bold.
+"Create a button that when clicked sends
+  the message #greet to the current object."
+button := PluggableButtonMorph 
+	model: [greetingLabel contents: 'Hello, ', input text, '!']
+	action: #value.
+button label: 'Greet'.
+row := LayoutMorph newRow
+	gap: 10;
+	addMorph: (LabelMorph contents: 'Name:');
+	addMorph: input;
+ 	addMorph: button.
+view
+	padding: 20;
+	addMorph: row;
+	addMorph: greetingLabel;
+	openInWorld
+```
 
-Rendering a single morph isn't particularly interesting.
-Let's render some labels, a text input, and a button
-to implement a simple application.
+Let's change the simple "Hello World" app we've built so it can be
+inside a window that is opened from the World menu. In the previous
+code, edit the end of the script to insert our view in a SystemWindow:
 
-![Greeter morph](cuis-morphic-greeter.png)
+```smalltalk
+[...]
+view
+	padding: 20;
+	addMorph: row;
+	addMorph: greetingLabel.	
+SystemWindow new ::
+	addMorph: view;
+	openInWorld 
+```
 
-1. Create a class category named `Demo`.
+## Learn how to layout components
 
-1. Create a class in that category named `HelloWorld`
-   that is a subclass of `LayoutMorph`.
+A GUI is a place where several interactive and non-interactive
+components are laid out together.  Designing a new GUI starts by
+thinking how to pack together its components.  This chapter explain
+how layout works in Cuis.
 
-   ```smalltalk
-   LayoutMorph subclass: #HelloWorld
-       instanceVariableNames: 'greetingLabel input'
-       classVariableNames: ''
-       poolDictionaries: ''
-       category: 'Morf'
-   ```
-
-1. Add the following class method:
-
-   ```smalltalk
-   new
-
-       ^ self newColumn
-   ```
-
-1. Add the following instance method:
-
-   ```smalltalk
-   initialize
-        | button font row |
-
-        super initialize. "DON'T FORGET THIS!"
-
-        "Create a single-line text input.
-        Using zero for the height causes it to calculate
-        the minimum required height for a single line."
-        input := TextModelMorph withText: '' ::
-            hideScrollBarsIndefinitely;
-            morphExtent: 200 @ 0;
-            wrapFlag: false.
-
-        "Create a button that when clicked sends
-        the message #greet to the current object."
-        button := PluggableButtonMorph model: self action: #greet.
-        button label: 'Greet'.
-
-        row := LayoutMorph newRow
-            gap: 10;
-            addMorph: (LabelMorph contents: 'Name:');
-            addMorph: input;
-            addMorph: button.
-
-        font := FontFamily defaultFamilyAndPointSize.
-        greetingLabel := LabelMorph contents: '' ::
-            color: Color red;
-            font: font bold.
-
-        self
-            padding: 20;
-            addMorph: row;
-            addMorph: greetingLabel.
-   ```
-
-1. Add the following instance method:
-
-   ```smalltalk
-   greet
-       "Update greetingLabel with a message
-       that includes text from the input."
-       | name |
-
-       name := input text.
-       greetingLabel contents: 'Hello, ', name, '!'
-   ```
-
-1. Evaluate the following expression in a Workspace:
-
-   ```smalltalk
-   HelloWorld new openInWorld.
-   ```
-
-1. Enter a name in the text input and click the "Greet" button.
-
-### Creating a Window
-
-Let's change the simple "Hello World" app we've built
-so it can be inside a window that is opened from the World menu.
-
-TODO: Add steps here.
+*Let's find another example, a bit more complex, requiring subclassing*
 
 ## Useful design patterns for GUI
 
