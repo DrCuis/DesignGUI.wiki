@@ -3,9 +3,10 @@
 ## Overview
 
 The standard Cuis package for building user interfaces is Morphic 3.
-The classes provided by this package are in the class category "Morphic".
-What non-Smalltalk GUI libraries refer to as "components" or "widgets"
-are called "morphs" in Cuis.
+The classes provided by this package are in the class category
+"Morphic".  What non-Smalltalk GUI libraries refer to as "components"
+or "widgets" are called "morphs" in Cuis; therefore in the rest of
+this book the terms Morph, widget, component are interchangeable.
 
 There are many provided morphs that are subclasses of the class `Morph`
 and it's easy to create custom morphs.
@@ -94,28 +95,59 @@ SystemWindow new ::
 
 ## Learn how to layout components
 
+**Use the Quick Start example as the base theme for the chapter in
+this section. If necessary elaborate a bit more the example**
+
 A GUI is a place where several interactive and non-interactive
 components are laid out together. Designing a new GUI starts by
 thinking how to pack together its components. This chapter explain
 how layout works in Cuis.
 
+The object to design layout is the LayoutMoprh, it is indeed a Morph;
+the direct consequence is that layout instances can be nested into
+each others. The first things to examine is its hierarchy, in a
+browser search for the LayoutMorph class Ctrl-f, then type in
+LayoutM. 
+
+![Layout Hierarchy](layoutHierarchy.png "Layout hierarchy")
+
+
+### Straighforward layout
+
+Pack in row and column morph and observe. Write about the adjuster
+morph too.
+
+### Adjusting the layout appearence
+Color, gap, padding, border those are the attributes of layout morph.
+
+
+
+### Customize layout
+
+Adjust the specification to layout morphs.
+
 _Let's find another example, a bit more complex, requiring subclassing_
 
+## Handle user interaction
+
+How should the user actions in the GUI be reflected in the underneath
+model? How should a model be designed?
+
 ## Useful design patterns for GUI
+**Introduce the Presenter and Model to handle user interaction and to
+keep the state**
 
-If not carefully designed to separate responsibilities, a GUI application code can quickly becomes a mess. In this chapter, we present the MVP pattern to separate responsibilities between Model, View and Presenter. It is a minimal approach on How to implement the MVP pattern with Cuis.
-
-## Creating a Window
-
-Let's change the simple "Hello World" app we've built
-so it can be inside a window that is opened from the World menu.
-
-TODO: Add steps here.
+If not carefully designed to separate responsibilities, a GUI
+application code can quickly becomes a mess. In this chapter, we
+present the MVP pattern to separate responsibilities between Model,
+View and Presenter. It is a minimal approach on How to implement the
+MVP pattern with Cuis.
 
 ## What and Where?
-
+**Back to more low level aspects**
 Which widgets to use in the standard image? Where to find additional widgets?
 
 ## Advanced design patterns in GUI design
+**Teach a few design patterns needed for any serious GUI development**
 
 Advanced design patterns useful in GUI design: Tools, Command
