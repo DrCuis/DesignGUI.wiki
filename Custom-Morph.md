@@ -1,6 +1,7 @@
 # Suggested contents
 
 ## Overview
+
 Cuis offers the possibility to easily design your own Morphs --
 widgets you can interact with and later integrate in your GUI
 application. There are two ways to design a custom Morph: to build an
@@ -17,7 +18,6 @@ and the handling of the input events; for the former, Cuis offers a
 vector graphics anti-aliased canvas, the latter is done by a mechanism
 to filter and to handle mouse and keyboard events occurring in the
 scope of the custom Morph.
-
 
 ## Custom Morphs
 

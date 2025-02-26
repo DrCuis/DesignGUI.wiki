@@ -4,7 +4,7 @@
 
 The standard Cuis package for building user interfaces is Morphic 3.
 The classes provided by this package are in the class category
-"Morphic".  What non-Smalltalk GUI libraries refer to as "components"
+"Morphic". What non-Smalltalk GUI libraries refer to as "components"
 or "widgets" are called "morphs" in Cuis; therefore in the rest of
 this book the terms Morph, widget, component are interchangeable.
 
@@ -92,7 +92,6 @@ SystemWindow new ::
     openInWorld
 ```
 
-
 ## Learn how to layout components
 
 **Use the Quick Start example as the base theme for the chapter in
@@ -107,10 +106,9 @@ The object to design layout is the LayoutMoprh, it is indeed a Morph;
 the direct consequence is that layout instances can be nested into
 each others. The first things to examine is its hierarchy, in a
 browser search for the LayoutMorph class Ctrl-f, then type in
-LayoutM. 
+LayoutM.
 
 ![Layout Hierarchy](layoutHierarchy.png "Layout hierarchy")
-
 
 ### Straighforward layout
 
@@ -118,9 +116,8 @@ Pack in row and column morph and observe. Write about the adjuster
 morph too.
 
 ### Adjusting the layout appearence
+
 Color, gap, padding, border those are the attributes of layout morph.
-
-
 
 ### Customize layout
 
@@ -134,6 +131,7 @@ How should the user actions in the GUI be reflected in the underneath
 model? How should a model be designed?
 
 ## Useful design patterns for GUI
+
 **Introduce the Presenter and Model to handle user interaction and to
 keep the state**
 
@@ -144,10 +142,12 @@ View and Presenter. It is a minimal approach on How to implement the
 MVP pattern with Cuis.
 
 ## What and Where?
+
 **Back to more low level aspects**
 Which widgets to use in the standard image? Where to find additional widgets?
 
 ## Advanced design patterns in GUI design
+
 **Teach a few design patterns needed for any serious GUI development**
 
 Advanced design patterns useful in GUI design: Tools, Command
