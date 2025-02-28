@@ -1,25 +1,29 @@
-# Suggested contents
+# The Art of Morph
+Creating custom Moprhs in Cuis-Smalltalk
 
 ## Overview
 
 Cuis offers the possibility to easily design your own Morphs --
 widgets you can interact with and later integrate in your GUI
-application. There are two ways to design a custom Morph: to build an
+application. There are two ways to design a custom Morph: as an
 aggregate of existing Morphs or to design it from scratch.
 
-Building a new Morph with an aggregate of existing Morph is mainly
+Building a new Morph with an aggregate of existing Morphs is mainly
 about laying out together Morphs and let the aggregated Morphs manage
-the low level drawings and input events operation. When there is a
+the low level drawings and input event operations. When there is a
 need for a custom Morph, this is the path to investigate first; if
-there is no way to do so then, consider designing from scratch a Morph.
+there is no way to do so, then consider designing from scratch a Morph.
 
 Designing from scratch a Morph requires to deal with its appearance
 and the handling of the input events; for the former, Cuis offers a
-vector graphics anti-aliased canvas, the latter is done by a mechanism
+vector graphics anti-aliased canvas, the latter is done with a mechanism
 to filter and to handle mouse and keyboard events occurring in the
 scope of the custom Morph.
 
-## Custom Morphs
+## Design a Morph by reuse
+
+
+## Design a Morph from scratch
 
 It's easy to create custom morphs.
 Just create a subclass of an existing morph class.
