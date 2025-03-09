@@ -1,7 +1,7 @@
 # The Art of Morph
 Creating custom Moprhs in Cuis-Smalltalk
 
-## Overview
+## 1. Overview
 
 Cuis offers the possibility to easily design your own Morphs --
 widgets you can interact with and later integrate in your GUI
@@ -20,10 +20,10 @@ vector graphics anti-aliased canvas, the latter is done with a mechanism
 to filter and to handle mouse and keyboard events occurring in the
 scope of the custom Morph.
 
-## Design a Morph by reuse
+## 2. Design a Morph by reuse
 
 
-## Design a Morph from scratch
+## 3. Design a Morph from scratch
 
 It's easy to create custom morphs.
 Just create a subclass of an existing morph class.
@@ -65,7 +65,7 @@ drawOn: aCanvas
 
 To render this, open a Workspace and evaluate `CircleDemo new openInWorld`.
 
-## Event Handling
+## 3. Event Handling
 
 Let's explore how custom morphs can react to
 mouse hovers, mouse clicks, and keystrokes.

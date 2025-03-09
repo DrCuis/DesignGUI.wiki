@@ -1,6 +1,6 @@
 # Suggested contents
 
-## Overview
+## 1. Overview
 
 The standard Cuis framework for building user interfaces is Morphic 3.
 The classes provided by this framework are in the class category
@@ -15,7 +15,7 @@ The primary way of organizing morphs is to create instances of `LayoutMorph`
 and add submorphs to them.
 Instances of `LayoutMorph` can be nested to achieve pretty much any layout.
 
-## Quick Start
+## 2. Quick Start
 
 Open a Workspace and execute the following expressions.
 
@@ -92,7 +92,7 @@ SystemWindow new ::
     openInWorld
 ```
 
-## Layout components
+## 3. Layout components
 
 **Use the Quick Start example as the base theme for the chapter in
 this section. If necessary elaborate a bit more the example**
@@ -125,14 +125,14 @@ Adjust the specification to layout morphs.
 
 _Let's find another example, a bit more complex, requiring subclassing_
 
-## What is a Morph after all?
+## 4. What is a Morph after all?
 
-## Handle user interaction
+## 5. Handle user interaction
 
 How should the user actions in the GUI be reflected in the underneath
 model? How should a model be designed?
 
-## Design patterns for GUI
+## 6. Design patterns for GUI
 
 **Introduce the Presenter and Model to handle user interaction and to
 keep the state**
@@ -143,12 +143,12 @@ present the MVP pattern to separate responsibilities between Model,
 View and Presenter. It is a minimal approach on How to implement the
 MVP pattern with Cuis.
 
-## Which components? Where to find more?
+## 7. Which components? Where to find more?
 
 **Back to more low level aspects**
 Which widgets to use in the standard image? Where to find additional widgets?
 
-## Advanced design patterns in GUI
+## 8. Advanced design patterns in GUI
 
 **Teach a few design patterns needed for any serious GUI development**
 
