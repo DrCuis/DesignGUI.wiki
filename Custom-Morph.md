@@ -1,4 +1,5 @@
 # The Art of Morph
+
 Creating custom Moprhs in Cuis-Smalltalk
 
 ## 1. Overview
@@ -21,7 +22,6 @@ to filter and to handle mouse and keyboard events occurring in the
 scope of the custom Morph.
 
 ## 2. Design a Morph by reuse
-
 
 ## 3. Design a Morph from scratch
 
@@ -68,7 +68,7 @@ To render this, open a Workspace and evaluate `CircleDemo new openInWorld`.
 ## 3. Event Handling
 
 Let's explore how custom morphs can react to
-mouse hovers, mouse clicks, and keystrokes.
+mouse clicks, mouse hovers, and keystrokes.
 
 Building on the previous example, here is a custom morph
 whose color toggles between red and green each time it is clicked.
@@ -96,7 +96,7 @@ initialize
     'Click the circle to toggle its color.' print.
 
 requiresVectorCanvas
-    ^ true
+    ^ true "enables using drawing methods in drawOn: below"
 
 drawOn: aCanvas
     aCanvas fillColor: color do: [
@@ -145,7 +145,7 @@ initialize
     'Hover over the circle to change its color and unhover to change it back.' print.
 
 requiresVectorCanvas
-    ^ true
+    ^ true "enables using drawing methods in drawOn: below"
 
 drawOn: aCanvas
     aCanvas fillColor: color do: [
@@ -194,7 +194,7 @@ initialize
     'Move mouse over the circle and press r, g, or b to change its color.' print.
 
 requiresVectorCanvas
-    ^ true
+    ^ true "enables listening for mouse enter events"
 
 drawOn: aCanvas
     aCanvas fillColor: color do: [
@@ -209,9 +209,10 @@ handlesMouseOver: aMouseEvent
 mouseEnter: event
     super mouseEnter: event.
 
+    "If the user opted for focus to automatically
+     move focus to the morph under the cursor then tell
+     the cursor (event hand) to give focus to this morph."
     Preferences at: #focusFollowsMouse :: ifTrue: [
-        "This gives the morph focus when the mouse cursor is over it.
-         It must have focus in order to receive key events."
         event hand newKeyboardFocus: self
     ].
 
