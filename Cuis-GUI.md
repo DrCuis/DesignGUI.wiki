@@ -16,6 +16,7 @@ and add submorphs to them.
 Instances of `LayoutMorph` can be nested to achieve pretty much any layout.
 
 ## 2. Quick Start -> to be merge with Overview
+_Written_
 
 Open a Workspace and execute the following expressions.
 
@@ -93,6 +94,7 @@ SystemWindow new ::
 ```
 
 ## 3. Layout components
+_Written_
 
 **Use the Quick Start example as the base theme for the chapter in
 this section. If necessary elaborate a bit more the example**
@@ -126,11 +128,24 @@ Adjust the specification to layout morphs.
 _Let's find another example, a bit more complex, requiring subclassing_
 
 ## 4. What is a Morph after all?
+_Written_
 
 ## 5. Handle user interaction
 
 How should the user actions in the GUI be reflected in the underneath
 model? How should a model be designed?
+
+Starting with this chapter, we illustrate with a game design. What
+about **memory color game**? A N x M grid of colored paired squares
+the user needs to find.
+
+This chapter present the use of layout, pluggedMorph. The is the top
+level morph.
+
+The game grows with the next chapter in design and features.
+
+The game would grow in the following chapters with patterns as MVP,
+Command and Tool and additional widget.
 
 ## 6. Design patterns for GUI
 
@@ -143,13 +158,23 @@ present the MVP pattern to separate responsibilities between Model,
 View and Presenter. It is a minimal approach on How to implement the
 MVP pattern with Cuis.
 
+In the game design is added a model and presenter to separate view,
+model and user action in the presenter.
+
+
 ## 7. Which components? Where to find more?
 
 **Back to more low level aspects**
 Which widgets to use in the standard image? Where to find additional widgets?
+
+In the game design, we introduce some use case of these additional widget: scrollPane, list morph, dialog to set game preferences, etc.
 
 ## 8. Advanced design patterns in GUI
 
 **Teach a few design patterns needed for any serious GUI development**
 
 Advanced design patterns useful in GUI design: Tools, Command
+
+In the game design, we introduce the undo/redo command pattern to discard
+user action, and the tool to introduce different paradigm of the game,
+for example 3-matches
