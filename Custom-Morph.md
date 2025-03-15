@@ -65,7 +65,7 @@ drawOn: aCanvas
 
 To render this, open a Workspace and evaluate `CircleDemo new openInWorld`.
 
-## 3. Event Handling
+## 4. Event Handling
 
 Let's explore how custom morphs can react to
 mouse hovers, mouse clicks, and keystrokes.

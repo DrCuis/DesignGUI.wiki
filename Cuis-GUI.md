@@ -1,6 +1,6 @@
 # Suggested contents
 
-## 1. Overview
+## 1. Overview -> To be renamed Introduction
 
 The standard Cuis framework for building user interfaces is Morphic 3.
 The classes provided by this framework are in the class category
@@ -15,7 +15,7 @@ The primary way of organizing morphs is to create instances of `LayoutMorph`
 and add submorphs to them.
 Instances of `LayoutMorph` can be nested to achieve pretty much any layout.
 
-## 2. Quick Start
+## 2. Quick Start -> to be merge with Overview
 
 Open a Workspace and execute the following expressions.
 
