@@ -139,8 +139,10 @@ Starting with this chapter, we illustrate with a game design. What
 about **memory color game**? A N x M grid of colored paired squares
 the user needs to find.
 
-This chapter present the use of layout, pluggedMorph. The is the top
-level morph.
+This chapter present the use of layout, pluggedMorph, SystemWindow as
+both the top level morph and model. Additional morph to consider: a
+toolbar to start, reset the game; a status bar to inform on tuple
+failure, success; a score moprh.
 
 The game grows with the next chapter in design and features.
 
@@ -159,7 +161,8 @@ View and Presenter. It is a minimal approach on How to implement the
 MVP pattern with Cuis.
 
 In the game design is added a model and presenter to separate view,
-model and user action in the presenter.
+model and user action in the presenter. The idea is to keep the game
+features identical and focus on its internal redesign.
 
 
 ## 7. Which components? Where to find more?
@@ -167,7 +170,9 @@ model and user action in the presenter.
 **Back to more low level aspects**
 Which widgets to use in the standard image? Where to find additional widgets?
 
-In the game design, we introduce some use case of these additional widget: scrollPane, list morph, dialog to set game preferences, etc.
+In the game design, we introduce some use case of these additional
+widget: scrollPane for the status bar, list morph, dialog to set game
+preferences, etc.
 
 ## 8. Advanced design patterns in GUI
 
@@ -175,6 +180,7 @@ In the game design, we introduce some use case of these additional widget: scrol
 
 Advanced design patterns useful in GUI design: Tools, Command
 
-In the game design, we introduce the undo/redo command pattern to discard
-user action, and the tool to introduce different paradigm of the game,
-for example 3-matches
+In the game design, we introduce the undo/redo command pattern to
+discard user action, and the tool to introduce different paradigm of
+the game, for example n-tuple (not sure about this one as it can be
+designed without the tool pattern)
