@@ -1,6 +1,8 @@
 # Suggested contents
 
-## 1. Overview -> To be renamed Introduction
+## 1. Introduction
+### Overview
+_To be completed_
 
 The standard Cuis framework for building user interfaces is Morphic 3.
 The classes provided by this framework are in the class category
@@ -15,8 +17,8 @@ The primary way of organizing morphs is to create instances of `LayoutMorph`
 and add submorphs to them.
 Instances of `LayoutMorph` can be nested to achieve pretty much any layout.
 
-## 2. Quick Start -> to be merge with Overview
-_Written_
+### Quick Start
+_To be completed_
 
 Open a Workspace and execute the following expressions.
 
@@ -93,7 +95,7 @@ SystemWindow new ::
     openInWorld
 ```
 
-## 3. Layout components
+## 2. Layout components
 _Written_
 
 **Use the Quick Start example as the base theme for the chapter in
@@ -127,10 +129,10 @@ Adjust the specification to layout morphs.
 
 _Let's find another example, a bit more complex, requiring subclassing_
 
-## 4. What is a Morph after all?
+## 3. What is a Morph after all?
 _Written_
 
-## 5. Handle user interaction
+## 4. Handle user interaction
 
 How should the user actions in the GUI be reflected in the underneath
 model? How should a model be designed?
@@ -149,7 +151,7 @@ The game grows with the next chapter in design and features.
 The game would grow in the following chapters with patterns as MVP,
 Command and Tool and additional widget.
 
-## 6. Design patterns for GUI
+## 5. Design GUI application
 
 **Introduce the Presenter and Model to handle user interaction and to
 keep the state**
@@ -165,7 +167,7 @@ model and user action in the presenter. The idea is to keep the game
 features identical and focus on its internal redesign.
 
 
-## 7. Which components? Where to find more?
+## 6. Which components? Where to find more?
 
 **Back to more low level aspects**
 Which widgets to use in the standard image? Where to find additional widgets?
@@ -174,11 +176,11 @@ In the game design, we introduce some use case of these additional
 widget: scrollPane for the status bar, list morph, dialog to set game
 preferences, etc.
 
-## 8. Advanced design patterns in GUI
-
+## 7. Design patterns in GUI
+	
 **Teach a few design patterns needed for any serious GUI development**
 
-Advanced design patterns useful in GUI design: Tools, Command
+Design patterns useful in GUI design: Tools, Command
 
 In the game design, we introduce the undo/redo command pattern to
 discard user action, and the tool to introduce different paradigm of
